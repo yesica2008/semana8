@@ -1,0 +1,5 @@
+1. No exponer datos personales.
+2. Proteger las credenciales.
+3. Utilizar conexiones seguras.
+4. Registrar los accesos.
+5. Limitar el acceso a información sensible.
